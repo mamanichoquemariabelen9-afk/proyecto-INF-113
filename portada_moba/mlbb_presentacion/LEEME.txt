@@ -1,0 +1,24 @@
+LAND OF DAWN — PRESENTACIÓN WEB
+
+ARCHIVOS
+- index.html: estructura de la página.
+- estilo.css: diseño, colores, animaciones y adaptación móvil.
+- script.js: sonido ambiental original y pequeños efectos.
+- img/lunox-fantasia.jpg: ilustración generada para esta presentación.
+
+CÓMO ABRIR
+1. Extrae el ZIP.
+2. Abre la carpeta en Visual Studio Code.
+3. Abre index.html con Live Server (recomendado) o en el navegador.
+4. Necesitas conexión a internet para cargar Bootstrap, Bootstrap Icons, Google Fonts y las dos imágenes externas del carrusel.
+
+SONIDO
+El botón SONIDO genera tonos ambientales sencillos con Web Audio API. No incluye ni reproduce el sonido clásico original de Mobile Legends, que es contenido protegido.
+
+INTEGRACIÓN DEL EQUIPO
+Los enlaces del menú apuntan a estos ID:
+#inicio, #heroes, #roles, #mapas, #objetivos, #rangos
+Las secciones de héroes, roles, mapas, objetivos y rangos son espacios reservados. Tus compañeras pueden sustituir su contenido por el de sus secciones, conservando exactamente el ID para que los enlaces funcionen.
+
+NOTA
+Es una presentación fan-made y académica, no oficial ni afiliada a Moonton.
